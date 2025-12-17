@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.btn {
+    @apply bg-[#EE4248] py-[7px] px-[15px] text-white mt-5 rounded
+}
+
+/* .container {
+    @apply w-[1200px] m-auto
+} */
